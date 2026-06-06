@@ -1,0 +1,57 @@
+<form (ngSubmit)="onSubmit(); $event.preventDefault()">
+  <div class="input-group">
+    <p>
+      <label for="initial-investment"> INITIAL INVESTMENT </label>
+
+      <input
+        type="number"
+        id="initial-investment"
+        name="initialInvestment"
+        [ngModel]="enteredInitialInvestment()"
+        (ngModelChange)="enteredInitialInvestment.set($event)"
+      />
+    </p>
+
+    <p>
+      <label for="annual-investment"> ANNUAL INVESTMENT </label>
+
+      <input
+        type="number"
+        id="annual-investment"
+        name="annualInvestment"
+        [ngModel]="enteredAnnualInvestment()"
+        (ngModelChange)="enteredAnnualInvestment.set($event)"
+      />
+    </p>
+  </div>
+
+  <div class="input-group">
+    <p>
+      <label for="expected-return"> EXPECTED RETURN </label>
+
+      <input
+        type="number"
+        id="expected-return"
+        name="expectedReturnRate"
+        [ngModel]="enteredExpectedReturnRate()"
+        (ngModelChange)="enteredExpectedReturnRate.set($event)"
+      />
+    </p>
+
+    <p>
+      <label for="duration"> DURATION </label>
+
+      <input
+        type="number"
+        id="duration"
+        name="investmentDuration"
+        [ngModel]="enteredInvestmentDuration()"
+        (ngModelChange)="enteredInvestmentDuration.set($event)"
+      />
+    </p>
+  </div>
+
+  <p>
+    <button type="submit">CALCULATE</button>
+  </p>
+</form>
